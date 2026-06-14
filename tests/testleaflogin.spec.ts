@@ -1,5 +1,5 @@
 import { chromium, test } from "@playwright/test";
-
+//test leaf application Application
 test("Login Page",async({page})=>{
 
 await page.goto("http://leaftaps.com/opentaps/control/main")
